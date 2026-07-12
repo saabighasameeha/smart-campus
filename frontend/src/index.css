@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  @apply bg-slate-50 text-slate-800 dark:bg-gray-900 dark:text-slate-100;
+}
+
+.card {
+  @apply bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 p-5 transition-all;
+}
+
+.card:hover {
+  @apply shadow-md;
+}
+
+.stat-value {
+  @apply text-2xl font-bold text-gray-800 dark:text-white;
+}
+
+.stat-label {
+  @apply text-sm text-gray-500 dark:text-gray-400;
+}
+
+.btn-primary {
+  @apply bg-primary-500 hover:bg-primary-600 text-white font-medium px-4 py-2 rounded-lg transition-colors;
+}
+
+.badge {
+  @apply text-xs font-semibold px-2 py-1 rounded-full;
+}
